@@ -1,0 +1,65 @@
+:root{
+	--bg:#f6f8fb;
+	--card:#ffffff;
+	--muted:#6b7280;
+	--primary:#0ea5a4;
+	--accent:#ffb020;
+	--purple:#7c3aed;
+	--glass: rgba(255,255,255,0.6);
+	--radius:12px;
+	font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;background:var(--bg);margin:0;color:#0f172a;font-size:15px}
+a{color:inherit;text-decoration:none}
+.btn-ghost{background:none;border:0;color:var(--muted)}
+
+.sidebar{
+	position:fixed;left:0;top:0;bottom:0;width:280px;padding:0;background:linear-gradient(180deg,#06283D 0%, #0B4F6C 100%);color:#fff;display:flex;flex-direction:column;z-index:1050;
+}
+.sidebar .logo-box{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+.sidebar .nav-link{color:rgba(255,255,255,0.95);padding:.6rem .75rem;border-radius:8px;margin:0 6px}
+.sidebar .nav-link.active{background:linear-gradient(90deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02))}
+.sidebar .sub-link{display:block;padding:.45rem .9rem .45rem 2.2rem;color:rgba(255,255,255,0.8);font-size:.92rem}
+.sidebar .sidebar-footer{margin-top:auto;color:rgba(255,255,255,0.9)}
+.user-avatar{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center}
+
+.main-content{margin-left:280px;min-height:100vh;transition:margin-left .22s ease}
+@media (max-width:991px){ .sidebar{transform:translateX(-110%);transition:transform .25s ease} .main-content{margin-left:0} .sidebar.show{transform:translateX(0)} }
+
+.navbar{padding:.6rem 1rem}
+
+.hero-badge{width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg,var(--primary),#047481);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:1.6rem}
+
+.card{border:0;border-radius:14px;background:var(--card)}
+.stat-card .icon{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.25rem}
+
+.icon.bg-primary{background:linear-gradient(135deg,#06b6d4,#0ea5a4)}
+.icon.bg-success{background:linear-gradient(135deg,#10b981,#059669)}
+.icon.bg-warning{background:linear-gradient(135deg,#f59e0b,#ffb020)}
+.icon.bg-purple{background:linear-gradient(135deg,#7c3aed,#5b21b6)}
+
+.status-dot{width:10px;height:10px;border-radius:50%}
+
+.chat-widget{position:fixed;right:22px;bottom:22px;z-index:2000}
+.chat-toggle{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#06b6d4,#0ea5a4);color:#fff;border:0;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(7,89,107,0.15)}
+.chat-panel{width:340px;background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.chat-header{padding:12px;border-bottom:1px solid #eef2f7;align-items:center}
+.chat-body{padding:12px;display:flex;flex-direction:column;gap:10px;height:300px;overflow:auto;background:linear-gradient(180deg,#fbfdff,#f8fbff)}
+.chat-form{border-top:1px solid #eef2f7}
+.message{max-width:85%;padding:10px 12px;border-radius:12px;background:#f1f5f9}
+.message.bot{background:linear-gradient(180deg,#eef2ff,#f8fbff);align-self:flex-start}
+.message.user{background:linear-gradient(180deg,#0ea5a4,#06b6d4);color:#fff;align-self:flex-end}
+
+.chat-panel.d-none{display:none}
+.btn-close{background:none;border:0}
+
+.bg-purple{background:var(--purple) !important}
+
+/* small utilities */
+.d-none{display:none}
+.p-3{padding:1rem}
+.mt-3{margin-top:1rem}
+.shadow-sm{box-shadow:0 6px 18px rgba(12,20,34,0.06)}
+
